@@ -2,7 +2,7 @@ name: Publish MC atlas
 on:
   push:
     branches: [main]
-    paths: ['mcdex-latest.zip', 'dist/**', '.github/workflows/pages.yml']
+    paths: ['.upload/**', 'dist/**', '.github/workflows/pages.yml']
   workflow_dispatch:
 permissions:
   contents: write
@@ -22,7 +22,8 @@ jobs:
       - name: Import uploaded atlas
         if: hashFiles('dist/index.html') == ''
         run: |
-          unzip -q mcdex-latest.zip 'mcdex/dist/*' -d /tmp/atlas-import
+          cat .upload/atlas.part-* > /tmp/mcdex-latest.zip
+          unzip -q /tmp/mcdex-latest.zip 'mcdex/dist/*' -d /tmp/atlas-import
           cp -R /tmp/atlas-import/mcdex/dist ./dist
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
