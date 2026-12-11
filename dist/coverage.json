@@ -1,0 +1,38 @@
+{
+  "version": "26.3",
+  "source": "https://github.com/misode/mcmeta/tree/26.3-summary",
+  "registries": {
+    "block": 1286,
+    "item": 1658,
+    "entity_type": 161,
+    "worldgen/biome": 67
+  },
+  "entries": 2043,
+  "recipes": 2042,
+  "lootTables": 1447,
+  "imagePlaceholders": [
+    "air",
+    "cave_air",
+    "void_air",
+    "area_effect_cloud",
+    "block_display",
+    "breeze_wind_charge",
+    "eye_of_ender",
+    "falling_block",
+    "fireball",
+    "fishing_bobber",
+    "interaction",
+    "item",
+    "item_display",
+    "leash_knot",
+    "lightning_bolt",
+    "mannequin",
+    "marker",
+    "ominous_item_spawner",
+    "shulker_bullet",
+    "small_fireball",
+    "spawner_minecart",
+    "text_display",
+    "wither_skull"
+  ]
+}

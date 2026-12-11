@@ -1,0 +1,6 @@
+{
+  "java": "Misode mcmeta Java 26.3 assets (local pinned snapshot)",
+  "bedrock": "https://github.com/Mojang/bedrock-samples/tree/46ba6ea985fb5a92d79a9419198f10dda14c199d",
+  "pose_reference": "https://github.com/IsaiahPapa/minecraft-render-pipeline",
+  "notes": "Geometry source and simplified models are labelled on every detail preview. Minecraft assets belong to Mojang/Microsoft. Three.js MIT license in vendor/LICENSE."
+}
